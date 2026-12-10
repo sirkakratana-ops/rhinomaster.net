@@ -171,17 +171,18 @@ textarea {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .nav-links a {
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--text-secondary);
   padding: 6px 2px;
+  white-space: nowrap;
   position: relative;
   transition: color 0.2s ease;
 }
@@ -210,6 +211,11 @@ textarea {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
+}
+
+.nav-cta-desktop {
+  white-space: nowrap;
 }
 
 .lang-switch {
@@ -1209,7 +1215,7 @@ textarea {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1080px) {
   .nav-links,
   .nav-cta-desktop {
     display: none;
@@ -1231,6 +1237,9 @@ textarea {
   .mobile-menu-btn {
     display: inline-flex;
   }
+}
+
+@media (max-width: 768px) {
   .spotlight-card {
     grid-template-columns: 1fr;
   }
