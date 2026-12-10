@@ -10,7 +10,7 @@ Official website for **RHINO MASTER COMPANY (ក្រុមហ៊ុន រី�
 - `CNAME` — Custom domain configuration (`rhinomaster.net`) for GitHub Pages
 
 ## GitHub Pages & Custom Domain (`rhinomaster.net`) Setup
-1. Push this repository to GitHub (e.g., `Kakratana/rhinomaster.net`) on the `main` branch.
+1. Push this repository to GitHub (`sirkakratana-ops/rhinomaster.net`) on the `main` branch.
 2. In GitHub Repository **Settings → Pages**:
    - **Source**: Deploy from a branch → `main` / `/ (root)`.
    - **Custom domain**: `rhinomaster.net` (automatically read from `CNAME`).
@@ -21,4 +21,4 @@ Official website for **RHINO MASTER COMPANY (ក្រុមហ៊ុន រី�
      - `185.199.109.153`
      - `185.199.110.153`
      - `185.199.111.153`
-   - Optional `CNAME` record for `www` pointing to `<username>.github.io`.
+   - Optional `CNAME` record for `www` pointing to `sirkakratana-ops.github.io`.
