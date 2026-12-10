@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ | RHINO MASTER COMPANY — ជី និងថ្នាំកសិកម្មគុណភាពខ្ពស់</title>
+  <meta name="description" content="ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ (RHINO MASTER COMPANY) ផ្គត់ផ្គង់ជីកសិកម្ម NPK ជីទឹកបំប៉នស្លឹក និងថ្នាំការពារដំណាំគុណភាពខ្ពស់សម្រាប់កសិករកម្ពុជា។" />
+  <meta property="og:title" content="RHINO MASTER COMPANY — ជី និងថ្នាំកសិកម្មគុណភាពខ្ពស់" />
+  <meta property="og:description" content="ដំណោះស្រាយជី និងថ្នាំកសិកម្មកម្រិតខ្ពស់សម្រាប់ដំណាំស្រូវ ដំណាំហូបផ្លែ និងបន្លែនៅកម្ពុជា។" />
+  <meta property="og:image" content="assets/images/hero-farm.jpg" />
+  <meta property="og:url" content="https://rhinomaster.net" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/rhino-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span class="topbar-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="topbar_location">ភ្នំពេញ និងបណ្តាខេត្តទូទាំងប្រទេសកម្ពុជា</span>
+        </span>
+        <span class="topbar-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>info@rhinomaster.net</span>
+        </span>
+      </div>
+      <div class="topbar-info">
+        <span class="topbar-item" data-i18n="topbar_quality">ស្តង់ដារគុណភាពកសិកម្មទំនើប · ទំនុកចិត្តកសិករ</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="assets/images/rhino-logo.svg" alt="RHINO MASTER Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="brand_name">រីណូម៉ាស្ទ័រ</span>
+          <span class="brand-subtitle">RHINO MASTER COMPANY</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-i18n="nav_home">ទំព័រដើម</a></li>
+        <li><a href="#categories" data-i18n="nav_categories">ប្រភេទផលិតផល</a></li>
+        <li><a href="#catalog" data-i18n="nav_catalog">បញ្ជីជី និងថ្នាំ</a></li>
+        <li><a href="#guide" data-i18n="nav_guide">ការណែនាំបច្ចេកទេស</a></li>
+        <li><a href="#about" data-i18n="nav_about">អំពីក្រុមហ៊ុន</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">ទំនាក់ទំនង</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="km">ខ្មែរ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary nav-cta-desktop" data-i18n="nav_cta">ទាក់ទងទិញដុំ/រាយ</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <img src="assets/images/hero-farm.jpg" alt="Cambodian Agriculture Fields" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+          <span data-i18n="hero_badge">ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ · RHINO MASTER COMPANY</span>
+        </div>
+        <h1 data-i18n="hero_title">ដំណោះស្រាយជី និងថ្នាំកសិកម្មកម្រិតខ្ពស់ សម្រាប់ទិន្នផលដំណាំខ្ពស់បំផុត</h1>
+        <p data-i18n="hero_desc">យើងខ្ញុំផ្គត់ផ្គង់ជីគ្រាប់ NPK ជីទឹកបំប៉នស្លឹក និងថ្នាំការពារដំណាំស្តង់ដារអន្តរជាតិ ជួយឱ្យដំណាំស្រូវ ដំណាំហូបផ្លែ និងបន្លែលូតលាស់រឹងមាំ ទប់ទល់ជំងឺ និងទទួលបានផលចំណេញខ្ពស់។</p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-gold" data-i18n="hero_btn_products">មើលផលិតផលទាំងអស់</a>
+          <a href="#guide" class="btn btn-outline-light" data-i18n="hero_btn_guide">កម្មវិធីថែទាំដំណាំ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Stats Strip -->
+  <div class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">🌾</div>
+          <div>
+            <div class="stat-value">100%</div>
+            <div class="stat-label" data-i18n="stat_1">រូបមន្តស្តង់ដារគុណភាពពិត</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🧪</div>
+          <div>
+            <div class="stat-value">20+</div>
+            <div class="stat-label" data-i18n="stat_2">ប្រភេទជី និងថ្នាំកសិកម្ម</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🛡️</div>
+          <div>
+            <div class="stat-value">25</div>
+            <div class="stat-label" data-i18n="stat_3">ខេត្ត-រាជធានីទូទាំងកម្ពុជា</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">👨‍🌾</div>
+          <div>
+            <div class="stat-value">24/7</div>
+            <div class="stat-label" data-i18n="stat_4">ប្រឹក្សាបច្ចេកទេសកសិកម្ម</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category Spotlight -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="cat_kicker">ក្រុមផលិតផលស្នូល</span>
+        <h2 data-i18n="cat_title">ផលិតផលជី និងថ្នាំការពារដំណាំគ្រប់ដំណាក់កាល</h2>
+        <p data-i18n="cat_subtitle">ជ្រើសរើសប្រភេទផលិតផលតាមតម្រូវការដំណាំរបស់លោកអ្នក ដើម្បីទទួលបានទិន្នផលខ្ពស់ និងកាត់បន្ថយថ្លៃដើម។</p>
+      </div>
+
+      <div class="spotlight-grid">
+        <article class="spotlight-card">
+          <div class="spotlight-img-wrap">
+            <img src="assets/images/product-fertilizer.jpg" alt="Rhino Master Fertilizers" />
+          </div>
+          <div class="spotlight-body">
+            <span class="spotlight-tag" data-i18n="spot_fert_tag">អាហារូបត្ថម្ភដំណាំ</span>
+            <h3 data-i18n="spot_fert_title">ជីកសិកម្ម និងជីបំប៉នស្លឹក</h3>
+            <p data-i18n="spot_fert_desc">ជីគ្រាប់ NPK រូបមន្តពិសេស ជីសរីរាង្គ Humic និងជីទឹកបំប៉នឬស ជួយបែកគុម្ពលឿន ចេញផ្កាច្រើន និងគ្រាប់ធំទម្ងន់ល្អ។</p>
+            <button type="button" class="btn btn-primary" onclick="jumpToCategory('fertilizer')" data-i18n="spot_fert_btn">មើលក្រុមជីកសិកម្ម</button>
+          </div>
+        </article>
+
+        <article class="spotlight-card">
+          <div class="spotlight-img-wrap">
+            <img src="assets/images/product-pesticide.jpg" alt="Rhino Master Crop Protection" />
+          </div>
+          <div class="spotlight-body">
+            <span class="spotlight-tag" data-i18n="spot_pest_tag">ការពារដំណាំ</span>
+            <h3 data-i18n="spot_pest_title">ថ្នាំសម្លាប់សត្វល្អិត ផ្សិត និងស្មៅ</h3>
+            <p data-i18n="spot_pest_desc">ថ្នាំការពារ និងកំចាត់សត្វល្អិតបំផ្លាញ ជំងឺផ្សិត និងស្មៅចង្រៃយ៉ាងមានប្រសិទ្ធភាពខ្ពស់ មិនប៉ះពាល់ដល់ការលូតលាស់ដំណាំ។</p>
+            <button type="button" class="btn btn-primary" onclick="jumpToCategory('pesticide')" data-i18n="spot_pest_btn">មើលក្រុមថ្នាំកសិកម្ម</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Interactive Product Catalog -->
+  <section class="section section-muted" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="catalog_kicker">បញ្ជីផលិតផលផ្លូវការ</span>
+        <h2 data-i18n="catalog_title">ផលិតផល រីណូម៉ាស្ទ័រ (RHINO MASTER)</h2>
+        <p data-i18n="catalog_subtitle">ចុចលើផលិតផលនីមួយៗ ដើម្បីមើលសមាសធាតុផ្សំ កម្រិតប្រើប្រាស់ និងការណែនាំបច្ចេកទេសលម្អិត។</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="filter-tabs" id="filterTabs">
+          <button type="button" class="filter-tab active" data-filter="all" data-i18n="filter_all">ទាំងអស់</button>
+          <button type="button" class="filter-tab" data-filter="granular" data-i18n="filter_granular">ជីគ្រាប់ NPK</button>
+          <button type="button" class="filter-tab" data-filter="foliar" data-i18n="filter_foliar">ជីទឹក/បំប៉ន</button>
+          <button type="button" class="filter-tab" data-filter="insecticide" data-i18n="filter_insecticide">ថ្នាំសត្វល្អិត</button>
+          <button type="button" class="filter-tab" data-filter="fungicide" data-i18n="filter_fungicide">ថ្នាំជំងឺផ្សិត</button>
+          <button type="button" class="filter-tab" data-filter="herbicide" data-i18n="filter_herbicide">ថ្នាំស្មៅ</button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="productSearch" placeholder="ស្វែងរកឈ្មោះផលិតផល ឬដំណាំ..." data-i18n-placeholder="search_placeholder" />
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Crop Technical Guide -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="guide_kicker">បច្ចេកទេសកសិកម្ម</span>
+        <h2 data-i18n="guide_title">កម្មវិធីប្រើប្រាស់ជី និងថ្នាំតាមដំណាក់កាលដំណាំ</h2>
+        <p data-i18n="guide_subtitle">ជ្រើសរើសប្រភេទដំណាំខាងក្រោម ដើម្បីមើលតារាងណែនាំប្រើប្រាស់ផលិតផល រីណូម៉ាស្ទ័រ ឱ្យចំគោលដៅ។</p>
+      </div>
+
+      <div class="guide-tabs" id="guideTabs">
+        <button type="button" class="guide-tab active" data-crop="rice" data-i18n="crop_rice">🌾 ដំណាំស្រូវ</button>
+        <button type="button" class="guide-tab" data-crop="fruit" data-i18n="crop_fruit">🥭 ដំណាំហូបផ្លែ (ទុរេន / ស្វាយ)</button>
+        <button type="button" class="guide-tab" data-crop="veg" data-i18n="crop_veg">🥬 ដំណាំបន្លែ និងពោត</button>
+      </div>
+
+      <div class="guide-timeline" id="guideTimeline">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Company -->
+  <section class="section section-muted" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <span class="section-kicker" data-i18n="about_kicker">អំពីក្រុមហ៊ុន</span>
+          <h2 style="margin: 0 0 14px; font-size: clamp(1.55rem, 2.8vw, 2.15rem); color: var(--emerald-900);" data-i18n="about_title">ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ (RHINO MASTER COMPANY)</h2>
+          <p style="color: var(--text-secondary); margin: 0 0 18px;" data-i18n="about_desc">ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ ប្តេជ្ញាផ្តល់ជូនកសិករ និងដៃគូចែកចាយនៅកម្ពុជានូវផលិតផលជី និងថ្នាំកសិកម្មដែលមានប្រសិទ្ធភាពពិតប្រាកដ ស្របតាមលក្ខខណ្ឌដី និងអាកាសធាតុក្នុងតំបន់។</p>
+
+          <div class="about-features">
+            <div class="feature-box">
+              <h4 data-i18n="feat_1_title">គុណភាពជាចម្បង</h4>
+              <p data-i18n="feat_1_desc">គ្រប់ផលិតផលឆ្លងកាត់ការត្រួតពិនិត្យសារធាតុសកម្មត្រឹមត្រូវតាមស្តង់ដារ។</p>
+            </div>
+            <div class="feature-box">
+              <h4 data-i18n="feat_2_title">ប្រសិទ្ធភាពឆាប់រហ័ស</h4>
+              <p data-i18n="feat_2_desc">រូបមន្តងាយស្រូបយក ជួយដំណាំរឹងមាំ ទប់ទល់អាកាសធាតុប្រែប្រួល។</p>
+            </div>
+            <div class="feature-box">
+              <h4 data-i18n="feat_3_title">អ្នកជំនាញកសិកម្ម</h4>
+              <p data-i18n="feat_3_desc">មានក្រុមការងារបច្ចេកទេសចុះពិនិត្យ និងប្រឹក្សាផ្ទាល់ដល់ចម្ការ។</p>
+            </div>
+            <div class="feature-box">
+              <h4 data-i18n="feat_4_title">បណ្តាញចែកចាយទូទាំងប្រទេស</h4>
+              <p data-i18n="feat_4_desc">ស្វាគមន៍ដៃគូដេប៉ូលក់បន្ត និងកសិដ្ឋានធំៗនៅគ្រប់ខេត្តក្រុង។</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-panel">
+          <img src="assets/images/rhino-logo.svg" alt="Rhino Master Emblem" class="about-panel-logo" />
+          <h3 data-i18n="panel_title">បេសកកម្ម រីណូម៉ាស្ទ័រ</h3>
+          <p data-i18n="panel_desc">កម្លាំងខ្លាំងដូចរមាស — ផ្តល់ភាពរឹងមាំដល់ដំណាំ និងប្រាក់ចំណូលប្រកបដោយចីរភាពជូនកសិករកម្ពុជា។</p>
+          <ul class="promise-list">
+            <li>✅ <span data-i18n="promise_1">ធានាគុណភាពសារធាតុផ្សំពេញលេញ ១០០%</span></li>
+            <li>✅ <span data-i18n="promise_2">តម្លៃសមរម្យសម្រាប់កសិករ និងដេប៉ូចែកចាយ</span></li>
+            <li>✅ <span data-i18n="promise_3">ដឹកជញ្ជូនរហ័សទាន់ពេលវេលាដល់ទីតាំង</span></li>
+            <li>✅ <span data-i18n="promise_4">មានការបណ្តុះបណ្តាលបច្ចេកទេសប្រើប្រាស់ត្រឹមត្រូវ</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Dealer Inquiry -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="contact_kicker">ទំនាក់ទំនង</span>
+        <h2 data-i18n="contact_title">ទាក់ទងក្រុមហ៊ុន រីណូម៉ាស្ទ័រ</h2>
+        <p data-i18n="contact_subtitle">សួរព័ត៌មានផលិតផល បញ្ជាទិញដុំ-រាយ ឬចុះឈ្មោះធ្វើជាដៃគូចែកចាយតាមខេត្ត។</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon">🏢</div>
+            <div>
+              <h4 data-i18n="info_company_lbl">ឈ្មោះក្រុមហ៊ុន</h4>
+              <p>RHINO MASTER COMPANY (ក្រុមហ៊ុន រីណូម៉ាស្ទ័រ)</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <h4 data-i18n="info_web_lbl">គេហទំព័រផ្លូវការ</h4>
+              <p>https://rhinomaster.net</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4 data-i18n="info_email_lbl">អ៊ីមែលទំនាក់ទំនង</h4>
+              <p>info@rhinomaster.net</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4 data-i18n="info_addr_lbl">ទីតាំងការិយាល័យ</h4>
+              <p data-i18n="info_addr_val">រាជធានីភ្នំពេញ ព្រះរាជាណាចក្រកម្ពុជា</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕒</div>
+            <div>
+              <h4 data-i18n="info_hours_lbl">ម៉ោងធ្វើការ</h4>
+              <p data-i18n="info_hours_val">ចន្ទ – សៅរ៍ : 08:00 ព្រឹក – 05:30 ល្ងាច</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="inquiryForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName" data-i18n="form_name">ឈ្មោះរបស់អ្នក *</label>
+                <input type="text" id="fullName" required placeholder="ឧ. សុខ ដារ៉ា" />
+              </div>
+              <div class="form-group">
+                <label for="phone" data-i18n="form_phone">លេខទូរស័ព្ទ / Telegram *</label>
+                <input type="tel" id="phone" required placeholder="012 345 678" />
+              </div>
+              <div class="form-group">
+                <label for="province" data-i18n="form_province">ខេត្ត / រាជធានី</label>
+                <input type="text" id="province" placeholder="ឧ. បាត់ដំបង, កំពង់ចាម..." />
+              </div>
+              <div class="form-group">
+                <label for="productInterest" data-i18n="form_product">ផលិតផលដែលចាប់អារម្មណ៍</label>
+                <select id="productInterest">
+                  <option value="General Inquiry" data-i18n="opt_general">សាកសួរទូទៅ / ដេប៉ូចែកចាយ</option>
+                  <option value="RHINO NPK 16-16-8+TE">RHINO NPK 16-16-8+TE (50kg)</option>
+                  <option value="RHINO UREA 46-0-0">RHINO UREA 46-0-0 (50kg)</option>
+                  <option value="RHINO POTASH 15-5-25+TE">RHINO POTASH 15-5-25+TE (25kg)</option>
+                  <option value="RHINO HUMIC AMINO">RHINO HUMIC AMINO PRO (1L)</option>
+                  <option value="RHINO-ABA 3.6EC">RHINO-ABA 3.6EC (ថ្នាំសត្វល្អិត)</option>
+                  <option value="RHINO-CYPER 25EC">RHINO-CYPER 25EC (ថ្នាំដង្កូវ)</option>
+                  <option value="RHINO-AZOX TOP">RHINO-AZOX TOP (ថ្នាំផ្សិត)</option>
+                  <option value="RHINO-CLEAR 480SL">RHINO-CLEAR 480SL (ថ្នាំស្មៅ)</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="message" data-i18n="form_message">សារបន្ថែម / ប្រភេទដំណាំ</label>
+                <textarea id="message" rows="4" placeholder="សូមសរសេរបរិមាណ ឬបញ្ហាដំណាំដែលចង់ប្រឹក្សា..."></textarea>
+              </div>
+            </div>
+            <div style="margin-top: 18px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="form_submit">ផ្ញើសំណើសុំព័ត៌មាន</button>
+            </div>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+            <img src="assets/images/rhino-logo.svg" alt="Rhino Master" style="width: 44px; height: 44px;" />
+            <div>
+              <div style="font-weight: 800; color: #ffffff; font-size: 1.1rem;" data-i18n="brand_name">រីណូម៉ាស្ទ័រ</div>
+              <div style="font-size: 0.75rem; color: #f59e0b; letter-spacing: 0.06em;">RHINO MASTER COMPANY</div>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; line-height: 1.7; margin: 0;" data-i18n="footer_about">
+            ដៃគូកសិកម្មដ៏គួរឱ្យទុកចិត្តរបស់កសិករកម្ពុជា។ ផ្គត់ផ្គង់ជី និងថ្នាំកសិកម្មគុណភាពខ្ពស់សម្រាប់ទិន្នផលប្រសើរឡើង។
+          </p>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_nav">តំណភ្ជាប់រហ័ស</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav_home">ទំព័រដើម</a></li>
+            <li><a href="#catalog" data-i18n="nav_catalog">បញ្ជីជី និងថ្នាំ</a></li>
+            <li><a href="#guide" data-i18n="nav_guide">ការណែនាំបច្ចេកទេស</a></li>
+            <li><a href="#about" data-i18n="nav_about">អំពីក្រុមហ៊ុន</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_products">ក្រុមផលិតផល</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" onclick="jumpToCategory('granular')" data-i18n="filter_granular">ជីគ្រាប់ NPK</a></li>
+            <li><a href="#catalog" onclick="jumpToCategory('foliar')" data-i18n="filter_foliar">ជីទឹក/បំប៉ន</a></li>
+            <li><a href="#catalog" onclick="jumpToCategory('insecticide')" data-i18n="filter_insecticide">ថ្នាំសត្វល្អិត</a></li>
+            <li><a href="#catalog" onclick="jumpToCategory('fungicide')" data-i18n="filter_fungicide">ថ្នាំជំងឺផ្សិត</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_domain">គេហទំព័រ និងទំនាក់ទំនង</h4>
+          <ul class="footer-links">
+            <li>🌐 rhinomaster.net</li>
+            <li>✉️ info@rhinomaster.net</li>
+            <li>📍 Phnom Penh, Cambodia</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 RHINO MASTER COMPANY (rhinomaster.net). All rights reserved.</span>
+        <span data-i18n="footer_tagline">កម្លាំងកសិកម្មខ្មែរ · ទិន្នផលប្រកបដោយនិរន្តរភាព</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="spotlight-tag" id="modalCategoryTag"></span>
+          <h3 id="modalTitle" style="margin: 4px 0 0; color: var(--emerald-900); font-size: 1.35rem;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
