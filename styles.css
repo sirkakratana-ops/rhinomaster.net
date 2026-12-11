@@ -142,8 +142,8 @@ textarea {
 }
 
 .brand-logo {
-  width: 46px;
-  height: 46px;
+  height: 48px;
+  width: auto;
   object-fit: contain;
 }
 
@@ -883,10 +883,32 @@ textarea {
   box-shadow: var(--shadow-lg);
 }
 
-.about-panel-logo {
-  width: 68px;
-  height: 68px;
+.logo-badge {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
   margin-bottom: 18px;
+}
+
+.about-panel-logo {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-logo-badge {
+  padding: 8px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
 }
 
 .about-panel h3 {

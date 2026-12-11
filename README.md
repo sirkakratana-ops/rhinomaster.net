@@ -6,7 +6,7 @@ Official website for **RHINO MASTER COMPANY (ក្រុមហ៊ុន រី�
 - `index.html` — Bilingual (Khmer / English) responsive website
 - `styles.css` — Emerald & Harvest Gold theme styling
 - `app.js` — Product catalog, search/filter, crop management guide, and i18n
-- `assets/images/` — Brand emblem (`rhino-logo.svg`) and product/hero photography
+- `assets/images/` — Official brand logo (`rhino-master-logo.png`, `favicon.png`) and product/hero photography
 - `CNAME` — Custom domain configuration (`rhinomaster.net`) for GitHub Pages
 
 ## GitHub Pages & Custom Domain (`rhinomaster.net`) Setup
